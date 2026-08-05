@@ -642,7 +642,11 @@ h1 {
     font-size:32px;
 
 
-    color:#8b5cff;
+    color:#c084fc;
+
+    text-shadow:
+    0 0 10px #8b5cf6,
+    0 0 20px #8b5cf6;
 
 }.complete {
 
