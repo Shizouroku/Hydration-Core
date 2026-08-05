@@ -247,7 +247,6 @@ function completeGoal(){
     streakCount++;
 
 
-console.log("STREAK DEĞERİ:", streakCount);
 
     streak.textContent =
     streakCount+" DAYS";
