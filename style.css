@@ -1,0 +1,1021 @@
+@font-face {
+
+    font-family:"Sanguine";
+
+    src:url("fonts/Sanguine Frost.ttf");
+
+}
+
+
+@font-face {
+
+    font-family:"Angel";
+
+    src:url("fonts/Angel wish.ttf");
+
+}
+
+
+@font-face {
+
+    font-family:"Horst";
+
+    src:url("fonts/Horst Blackletter Demo.ttf");
+
+}
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body {
+
+    height:100vh;
+
+    background:transparent;
+
+    color:white;
+
+    font-family:"Segoe UI", sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.container {
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+
+
+/* SYMBOL */
+
+.symbol {
+
+    font-size:38px;
+
+    color:#8b5cff;
+
+    margin-bottom:15px;
+
+}
+
+
+
+h1 {
+
+    font-size:30px;
+    font-family:"Sanguine";
+
+    letter-spacing:6px;
+
+    color:#cfcfcf;
+
+    margin-bottom:45px;
+
+}
+
+
+
+/* =================
+   HYDRATION CORE
+================= */
+
+
+.core {
+
+    width:320px;
+
+    height:320px;
+
+
+    border-radius:50%;
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+        circle at 30% 25%,
+
+        rgba(255,255,255,.08),
+
+        transparent 25%
+
+    ),
+
+
+    rgba(20,10,35,.35);
+
+
+
+    border:
+
+    3px solid rgba(255,255,255,.12);
+
+
+
+    box-shadow:
+
+
+    0 0 35px rgba(139,92,255,.3),
+
+
+    inset 0 0 70px rgba(0,0,0,.8);
+
+}
+
+
+
+/* karanlık cam yansıması */
+
+.core::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    top:30px;
+
+
+    left:60px;
+
+
+    width:80px;
+
+
+    height:35px;
+
+
+
+    background:
+
+
+    rgba(255,255,255,.12);
+
+
+
+    border-radius:50%;
+
+
+
+    filter:blur(14px);
+
+
+
+    z-index:3;
+
+}
+
+
+
+/* SU */
+
+
+.water {
+
+
+    position:absolute;
+
+
+    bottom:-10px;
+
+
+    left:-10%;
+
+
+    width:120%;
+
+
+
+    height:0%;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+        to top,
+
+        #21003d,
+
+        #6d28d9
+
+    );
+
+
+
+    opacity:.85;
+
+
+
+    transition:
+
+    height 1.5s ease;
+
+
+
+    animation:
+
+
+    wave 4s infinite linear;
+
+}
+
+
+
+
+.water::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+
+    top:-25px;
+
+
+
+    left:-10%;
+
+
+
+    width:120%;
+
+
+
+    height:50px;
+
+
+
+    background:#7c3aed;
+
+
+
+    border-radius:50%;
+
+
+
+    animation:
+
+
+    waveTop 3s infinite ease-in-out;
+
+}
+
+
+
+
+@keyframes wave {
+
+
+    0% {
+
+        transform:translateX(0);
+
+    }
+
+
+    50% {
+
+        transform:translateX(-30px);
+
+    }
+
+
+    100% {
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+
+@keyframes waveTop {
+
+
+    0%,100% {
+
+        border-radius:
+
+        50% 40% 50% 40%;
+
+    }
+
+
+    50% {
+
+        border-radius:
+
+        40% 50% 40% 50%;
+
+    }
+
+}
+
+
+
+
+/* TEXT */
+
+
+.core-text {
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    z-index:5;
+
+}
+
+
+
+
+.core-text span {
+
+
+    font-size:45px;
+    font-family:"Angel";
+
+
+    font-weight:bold;
+
+}
+
+
+
+
+.core-text small {
+
+
+    margin-top:12px;
+
+
+    color:#999;
+
+
+    letter-spacing:2px;
+
+}
+
+
+
+
+/* =================
+   CRYSTALS
+================= */
+
+
+.crystals {
+
+
+    margin-top:40px;
+
+
+    width:320px;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    gap:18px;
+
+}
+
+
+
+
+.crystal {
+
+
+    width:20px;
+
+
+    height:20px;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+        135deg,
+
+        #444,
+
+        #0a0a0a
+
+    );
+
+
+
+    border:1px solid #555;
+
+
+
+    transform:rotate(45deg);
+
+
+
+    position:relative;
+
+
+
+    cursor:pointer;
+
+
+
+    transition:.4s;
+
+
+
+    animation:
+
+
+    crystalPulse 3s infinite ease-in-out;
+
+}
+
+
+
+
+
+.crystal::before {
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:7px;
+
+
+    height:7px;
+
+
+
+    background:#111;
+
+
+
+    top:6px;
+
+
+
+    left:6px;
+
+}
+
+
+
+
+.crystal.active {
+
+
+    background:
+
+
+    linear-gradient(
+
+        135deg,
+
+        #c084fc,
+
+        #581c87
+
+    );
+
+
+
+    box-shadow:
+
+
+    0 0 12px #8b5cf6,
+
+
+    0 0 25px #8b5cf6;
+
+
+
+    transform:
+
+
+    rotate(45deg)
+
+    scale(1.15);
+
+}
+
+
+
+
+.crystal.active::before {
+
+
+    background:#eee;
+
+}
+
+
+
+
+@keyframes crystalPulse {
+
+
+    0%,100% {
+
+        filter:brightness(1);
+
+    }
+
+
+    50% {
+
+        filter:brightness(1.2);
+
+    }
+
+}
+
+
+
+
+
+/* STREAK */
+
+
+.streak {
+
+
+    margin-top:40px;
+    font-family:"Horst";
+
+
+    color:#888;
+
+
+    letter-spacing:4px;
+
+}
+
+
+
+
+
+.streak strong {
+
+
+    display:block;
+
+
+    margin-top:10px;
+
+
+    font-size:32px;
+
+
+    color:#8b5cff;
+
+}.complete {
+
+    animation:
+
+    completePulse 1.5s infinite;
+
+}
+
+
+
+@keyframes completePulse {
+
+
+    0%,100% {
+
+        box-shadow:
+
+        0 0 35px rgba(139,92,255,.3);
+
+    }
+
+
+
+    50% {
+
+        box-shadow:
+
+        0 0 80px rgba(139,92,255,.9);
+
+    }
+
+}.complete {
+
+    animation:
+    completePulse 1.5s infinite;
+
+}
+
+
+
+@keyframes completePulse {
+
+
+    0%,100% {
+
+        box-shadow:
+
+        0 0 35px rgba(139,92,255,.3),
+
+        inset 0 0 70px rgba(0,0,0,.8);
+
+    }
+
+
+
+    50% {
+
+        box-shadow:
+
+        0 0 80px rgba(139,92,255,.9),
+
+        inset 0 0 70px rgba(139,92,255,.3);
+
+    }
+
+}/* Notion mini widget görünümü */
+
+body {
+    overflow-y:auto;
+}
+
+
+.container {
+    transform:scale(0.8);
+    transform-origin:center;
+}/* =========================
+   THORN FRAME
+========================= */
+
+.core {
+    isolation: isolate;
+}
+
+
+.thorn-frame {
+
+    position:absolute;
+
+    width:520px;
+
+    height:520px;
+
+    object-fit:contain;
+
+
+    left:50%;
+
+    top:50%;
+
+
+    transform:
+    translate(-50%,-50%);
+
+
+    z-index:1;
+
+
+    pointer-events:none;
+
+
+    filter:
+    drop-shadow(0 0 8px rgba(139,92,255,.45))
+    drop-shadow(0 0 18px rgba(139,92,255,.25));
+
+
+}
+
+
+/* yazılar her zaman üstte */
+
+.core-text {
+
+    z-index:2;
+
+}
+
+
+/* su sarmaşığın altında kalsın */
+
+.water {
+
+    z-index:2;
+
+}.water {
+    z-index: 3;
+}
+
+.thorn-frame {
+    z-index: 1;
+}
+
+.core-text {
+    z-index: 5;
+}.thorn-frame {
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:1;
+
+    pointer-events:none;
+
+    filter:
+    drop-shadow(0 0 8px rgba(139,92,255,.35));
+
+}.core-wrapper {
+
+    position:relative;
+
+    width:280px;
+
+    height:280px;
+
+}
+
+
+.thorn-frame {
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:1;
+
+    pointer-events:none;
+
+}
+
+
+.core {
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    left:0;
+
+    top:0;
+
+    z-index:2;
+
+}/* FINAL LAYOUT FIX */
+
+.container {
+    transform:scale(0.85);
+}
+
+
+h1 {
+    position:relative;
+    z-index:10;
+    margin-bottom:20px;
+}
+
+
+.core-wrapper {
+
+    width:300px;
+    height:300px;
+
+}
+
+
+.thorn-frame {
+
+    width:400px;
+    height:400px;
+
+    z-index:1;
+
+}
+
+
+
+.core {
+
+    width:270px;
+    height:270px;
+
+    left:15px;
+    top:15px;
+
+    z-index:2;
+
+}
+
+
+/* suyu daha doğal yap */
+
+.water {
+
+    border-radius:50%;
+
+}
+
+
+/* kristaller aşağıda kalsın */
+
+.crystals {
+
+    margin-top:55px;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+
+/* streak biraz aşağı */
+
+.streak {
+
+    margin-top:45px;
+
+}/* FINAL BALANCE FIX */
+
+.container {
+    transform:scale(0.8);
+}
+
+
+/* başlık ayrı kalsın */
+h1 {
+    margin-bottom:40px;
+    position:relative;
+    z-index:20;
+}
+
+
+/* dış çerçeve */
+.core-wrapper {
+
+    width:320px;
+    height:320px;
+
+}
+
+
+/* sarmaşık */
+.thorn-frame {
+
+    width:430px;
+    height:430px;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:1;
+
+}
+
+
+/* cam küre */
+.core {
+
+    width:250px;
+    height:250px;
+
+    left:35px;
+    top:35px;
+
+    z-index:2;
+
+}
+
+
+/* su */
+.water {
+
+    opacity:.75;
+
+}
+
+
+/* kristaller */
+.crystals {
+
+    margin-top:35px;
+
+}
+
+
+.streak {
+
+    margin-top:35px;
+
+}/* FINAL POSITION FIX */
+
+h1 {
+    margin-bottom:60px;
+}
+
+
+/* kristaller aşağı insin */
+
+.crystals {
+    margin-top:60px;
+}html, body {
+    width: 460px;
+    height: 750px;
+    overflow: hidden;
+}
+
+.container {
+    transform: scale(1.05);
+    transform-origin: center;
+}html {
+    background: transparent;
+}
