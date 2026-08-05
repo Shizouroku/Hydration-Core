@@ -34,8 +34,12 @@ body {
 
     height:100vh;
 
-    background:transparent;
-
+    background:
+    radial-gradient(
+        circle at center,
+        #1b0b2e,
+        #050505 70%
+    );
     color:white;
 
     font-family:"Segoe UI", sans-serif;
