@@ -1032,3 +1032,10 @@ h1 {
 .streak strong {
     color:#c084fc !important;
 }
+.streak,
+.streak strong {
+    color:#c084fc !important;
+    text-shadow:
+    0 0 10px #8b5cf6,
+    0 0 20px #8b5cf6;
+}
