@@ -1046,4 +1046,10 @@ h1 {
     text-shadow:
     0 0 10px #8b5cf6,
     0 0 20px #8b5cf6;
+}.streak strong {
+    display: block !important;
+    color: #c084fc !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 32px !important;
+    letter-spacing: 2px !important;
 }
