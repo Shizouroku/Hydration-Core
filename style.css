@@ -37,8 +37,9 @@ body {
     background:
     radial-gradient(
         circle at center,
-        #1b0b2e,
-        #050505 70%
+        #1a0b2e 0%,
+        #08040f 45%,
+        #020202 100%
     );
     color:white;
 
