@@ -1028,27 +1028,21 @@ h1 {
     background: transparent;
 }html {
     background: transparent;
-}
-.streak strong {
-    color:#c084fc !important;
-}
-.streak,
-.streak strong {
-    color:#c084fc !important;
-    text-shadow:
-    0 0 10px #8b5cf6,
-    0 0 20px #8b5cf6;
 }.streak {
-    color:#c084fc !important;
+    margin-top:40px;
+    font-family:"Horst";
+    color:#c084fc;
+    letter-spacing:4px;
 }
 
+
 .streak strong {
+    display:block;
+    margin-top:10px;
+    font-size:32px;
     color:#c084fc !important;
 
     text-shadow:
     0 0 10px #8b5cf6,
     0 0 20px #8b5cf6;
-}.streak strong {
-    color: red !important;
-    background: yellow !important;
 }
